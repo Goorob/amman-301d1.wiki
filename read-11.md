@@ -11,8 +11,9 @@ _ for loops :
    <%}%>
 _ for if statement : 
 <% if (user) { %>
-    <h2><%= user.name %></h2>
+    <h2  ><%= user.name %></h2>
 <% } %>
+
 _Layouts
 Currently EJS has no notion of blocks, only compile-time includes, however you may still utilize this feature to implement "layouts" by simply including a header and footer like so:
 
